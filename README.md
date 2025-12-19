@@ -1,0 +1,1 @@
+# TrendifyDeals2.github.io
